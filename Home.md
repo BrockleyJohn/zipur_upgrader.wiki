@@ -21,4 +21,4 @@ The application of the Phoenix update is largely automated and any manual steps 
 * delete any files that are required to be deleted
 * highlight follow-up actions (typically install new modules as required and run a security check to ensure file permissions are sensible)
 
-[Installation Guide](https://github.com/BrockleyJohn/zipur_upgrader/wiki/Upgrader-Installation-Instructions)
+## [Installation Guide](https://github.com/BrockleyJohn/zipur_upgrader/wiki/Upgrader-Installation-Instructions)
