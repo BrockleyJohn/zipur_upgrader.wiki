@@ -19,6 +19,7 @@ Straightaway after copying to the server, access the upgrader utility (e.g. http
 Immediately after you set a password, the addon performs some security checks:
 * first (on a non-Windows server) it checks permissions on the addon files and folders and sets them lower if too permissive
 * then (all servers) it checks if the addon's include folder is publicly accessible from the web, by attempting to access one. If the server returns a forbidden response, the installation is deemed secure, while if the file contents are returned, the installation is known not to be secure. It is not unusual, depending on server configuration, to get something in between (e.g. a forbidden page that returns a 200 success response). When the addon cannot determine the security status, it displays a button that opens another tab which may show the contents of a text file. If you cannot read the file contents (which begin "_If you can read this file_") then you can safely mark the installation as secure.
+![Screenshot - manual security check](https://raw.githubusercontent.com/BrockleyJohn/zipur_upgrader/refs/heads/master/Screenshot%20security%20check%20manual.png)
 * on an apache web server, the .htaccess files included will typically secure the addon without further action
 * on nginx servers which do not use .htaccess files, you will need to update the server configuration to protect the addon. An example rule is given when nginx is detected
 
