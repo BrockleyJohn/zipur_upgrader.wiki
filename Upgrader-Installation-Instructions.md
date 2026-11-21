@@ -22,5 +22,6 @@ Immediately after you set a password, the addon performs some security checks:
 ![Screenshot - manual security check](https://raw.githubusercontent.com/BrockleyJohn/zipur_upgrader/refs/heads/master/Screenshot%20security%20check%20manual.png)
 * on an apache web server, the .htaccess files included will typically secure the addon without further action
 * on nginx servers which do not use .htaccess files, you will need to update the server configuration to protect the addon. An example rule is given when nginx is detected
+![Screenshot nginx example](https://raw.githubusercontent.com/BrockleyJohn/zipur_upgrader/refs/heads/master/Screenshot%20nginx%20config.png)
 
 Stick with this until the security checks are satisfactory, to ensure you're not opening an exploit route.
